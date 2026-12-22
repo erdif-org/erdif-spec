@@ -1,5 +1,6 @@
 {
   "name": "InspireIdentifier",
+  "label": {"en": "INSPIRE identifier", "cs": "Identifikátor INSPIRE"},
   "file": "inspire-identifier",
   "types": [
     "erdif:InspireIdentifier"
@@ -12,6 +13,7 @@
     {
       "term": "theme",
       "iri": "erdif:inspireTheme",
+      "label": {"en": "INSPIRE theme", "cs": "Téma INSPIRE"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -29,6 +31,7 @@
     {
       "term": "namespace",
       "iri": "erdif:inspireNamespace",
+      "label": {"en": "INSPIRE namespace", "cs": "Jmenný prostor INSPIRE"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -39,6 +42,7 @@
     {
       "term": "localId",
       "iri": "erdif:inspireLocalId",
+      "label": {"en": "INSPIRE local ID", "cs": "Lokální ID INSPIRE"},
       "range": "xsd:string",
       "required": true,
       "description": {

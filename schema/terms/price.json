@@ -1,5 +1,6 @@
 {
   "name": "Price",
+  "label": {"en": "Price", "cs": "Cena"},
   "file": "price",
   "types": [
     "schema:PriceSpecification",
@@ -13,6 +14,7 @@
     {
       "term": "priceType",
       "iri": "erdif:priceType",
+      "label": {"en": "Price type", "cs": "Typ ceny"},
       "range": "erdif-cl:PriceType",
       "required": true,
       "codelist": "PriceType",
@@ -24,6 +26,7 @@
     {
       "term": "price",
       "iri": "schema:price",
+      "label": {"en": "Price amount", "cs": "Částka"},
       "range": "xsd:decimal",
       "required": false,
       "description": {
@@ -37,6 +40,7 @@
     {
       "term": "priceOnRequest",
       "iri": "erdif:priceOnRequest",
+      "label": {"en": "Price on request", "cs": "Cena na vyžádání"},
       "range": "xsd:boolean",
       "required": false,
       "description": {
@@ -47,6 +51,7 @@
     {
       "term": "priceCurrency",
       "iri": "schema:priceCurrency",
+      "label": {"en": "Price currency", "cs": "Měna"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -60,6 +65,7 @@
     {
       "term": "unitCode",
       "iri": "schema:unitCode",
+      "label": {"en": "Unit code", "cs": "Kód jednotky"},
       "range": "xsd:string",
       "required": false,
       "description": {
@@ -73,6 +79,7 @@
     {
       "term": "negotiable",
       "iri": "erdif:negotiable",
+      "label": {"en": "Negotiable", "cs": "Cena k jednání"},
       "range": "xsd:boolean",
       "required": false,
       "description": {

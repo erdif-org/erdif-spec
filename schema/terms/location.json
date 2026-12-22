@@ -1,5 +1,6 @@
 {
   "name": "Location",
+  "label": {"en": "Location", "cs": "Poloha"},
   "file": "location",
   "types": [
     "schema:Place",
@@ -13,6 +14,7 @@
     {
       "term": "globalIdentifier",
       "iri": "erdif:globalIdentifier",
+      "label": {"en": "Global identifier", "cs": "Globální identifikátor"},
       "range": "erdif:InspireIdentifier",
       "required": false,
       "description": {
@@ -23,6 +25,7 @@
     {
       "term": "geo",
       "iri": "schema:geo",
+      "label": {"en": "Geo coordinates", "cs": "Zeměpisné souřadnice"},
       "range": "schema:GeoCoordinates",
       "required": true,
       "description": {
@@ -33,6 +36,7 @@
     {
       "term": "approximateCoordinates",
       "iri": "erdif:approximateCoordinates",
+      "label": {"en": "Approximate coordinates", "cs": "Přibližné souřadnice"},
       "range": "xsd:boolean",
       "required": true,
       "description": {
@@ -43,6 +47,7 @@
     {
       "term": "localIdentifiers",
       "iri": "erdif:localIdentifier",
+      "label": {"en": "Local identifier", "cs": "Lokální identifikátor"},
       "range": "erdif:LocalIdentifier",
       "required": false,
       "cardinality": "0..*",
@@ -54,6 +59,7 @@
     {
       "term": "address",
       "iri": "schema:address",
+      "label": {"en": "Address", "cs": "Adresa"},
       "range": "schema:PostalAddress",
       "required": false,
       "description": {

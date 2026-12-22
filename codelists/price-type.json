@@ -1,5 +1,6 @@
 {
   "name": "PriceType",
+  "label": {"en": "Price type", "cs": "Typ ceny"},
   "description": {
     "en": "Type of price item.",
     "cs": "Typ cenové položky."

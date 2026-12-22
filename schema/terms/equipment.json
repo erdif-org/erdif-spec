@@ -1,5 +1,6 @@
 {
   "name": "Equipment",
+  "label": {"en": "Equipment", "cs": "Vybavení"},
   "file": "equipment",
   "types": [
     "erdif:Equipment"
@@ -12,6 +13,7 @@
     {
       "term": "equipmentType",
       "iri": "erdif:equipmentType",
+      "label": {"en": "Equipment type", "cs": "Typ vybavení"},
       "range": "erdif-cl:EquipmentType",
       "required": true,
       "codelist": "EquipmentType",
@@ -23,6 +25,7 @@
     {
       "term": "name",
       "iri": "schema:name",
+      "label": {"en": "Name", "cs": "Název"},
       "range": "rdf:langString",
       "required": false,
       "languageMap": true,

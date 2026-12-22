@@ -1,5 +1,6 @@
 {
   "name": "ConstructionType",
+  "label": {"en": "Construction type", "cs": "Typ konstrukce"},
   "description": {
     "en": "Main load-bearing construction of a building.",
     "cs": "Hlavní nosná konstrukce budovy."

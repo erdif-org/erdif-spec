@@ -1,5 +1,6 @@
 {
   "name": "EquipmentType",
+  "label": {"en": "Equipment type", "cs": "Typ vybavení"},
   "description": {
     "en": "Category of equipment.",
     "cs": "Kategorie vybavení."

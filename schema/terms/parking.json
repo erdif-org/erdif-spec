@@ -1,5 +1,6 @@
 {
   "name": "Parking",
+  "label": {"en": "Parking", "cs": "Parkování"},
   "file": "parking",
   "types": [
     "erdif:Parking"
@@ -12,6 +13,7 @@
     {
       "term": "parkingType",
       "iri": "erdif:parkingType",
+      "label": {"en": "Parking type", "cs": "Typ parkování"},
       "range": "erdif-cl:ParkingType",
       "required": true,
       "codelist": "ParkingType",
@@ -23,6 +25,7 @@
     {
       "term": "count",
       "iri": "erdif:count",
+      "label": {"en": "Count", "cs": "Počet"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -36,6 +39,7 @@
     {
       "term": "includedInPrice",
       "iri": "erdif:includedInPrice",
+      "label": {"en": "Included in price", "cs": "Zahrnuto v ceně"},
       "range": "xsd:boolean",
       "required": false,
       "description": {

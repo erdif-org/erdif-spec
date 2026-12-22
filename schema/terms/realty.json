@@ -1,5 +1,6 @@
 {
   "name": "Realty",
+  "label": {"en": "Realty", "cs": "Nemovitost"},
   "file": "realty",
   "types": [
     "schema:Accommodation",
@@ -13,6 +14,7 @@
     {
       "term": "realtyType",
       "iri": "erdif:realtyType",
+      "label": {"en": "Realty type", "cs": "Typ nemovitosti"},
       "range": "erdif-cl:RealtyType",
       "required": true,
       "codelist": "RealtyType",
@@ -24,6 +26,7 @@
     {
       "term": "ownershipType",
       "iri": "erdif:ownershipType",
+      "label": {"en": "Ownership type", "cs": "Typ vlastnictví"},
       "range": "erdif-cl:OwnershipType",
       "required": false,
       "codelist": "OwnershipType",
@@ -35,6 +38,7 @@
     {
       "term": "energyClass",
       "iri": "erdif:energyClass",
+      "label": {"en": "Energy class", "cs": "Energetická třída"},
       "range": "erdif-cl:EnergyClass",
       "required": false,
       "codelist": "EnergyClass",
@@ -46,6 +50,7 @@
     {
       "term": "condition",
       "iri": "erdif:condition",
+      "label": {"en": "Condition", "cs": "Stav"},
       "range": "erdif-cl:RealtyCondition",
       "required": false,
       "codelist": "RealtyCondition",
@@ -57,6 +62,7 @@
     {
       "term": "floorSize",
       "iri": "schema:floorSize",
+      "label": {"en": "Floor size", "cs": "Podlahová plocha"},
       "range": "schema:QuantitativeValue",
       "required": false,
       "description": {
@@ -74,6 +80,7 @@
     {
       "term": "plotSize",
       "iri": "erdif:plotSize",
+      "label": {"en": "Plot size", "cs": "Výměra pozemku"},
       "range": "schema:QuantitativeValue",
       "required": false,
       "description": {
@@ -91,6 +98,7 @@
     {
       "term": "floorLevel",
       "iri": "erdif:floorLevel",
+      "label": {"en": "Floor level", "cs": "Podlaží"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -101,6 +109,7 @@
     {
       "term": "accessibility",
       "iri": "erdif:accessibility",
+      "label": {"en": "Accessibility", "cs": "Bezbariérovost"},
       "range": "erdif-cl:AccessibilityFeature",
       "required": false,
       "cardinality": "0..*",
@@ -113,6 +122,7 @@
     {
       "term": "location",
       "iri": "erdif:location",
+      "label": {"en": "Location", "cs": "Poloha"},
       "range": "erdif:Location",
       "required": true,
       "description": {
@@ -123,6 +133,7 @@
     {
       "term": "building",
       "iri": "erdif:building",
+      "label": {"en": "Building", "cs": "Budova"},
       "range": "erdif:Building",
       "required": false,
       "description": {
@@ -133,6 +144,7 @@
     {
       "term": "rooms",
       "iri": "erdif:room",
+      "label": {"en": "Room", "cs": "Místnost"},
       "range": "erdif:Room",
       "required": false,
       "cardinality": "0..*",
@@ -144,6 +156,7 @@
     {
       "term": "utilityNetworks",
       "iri": "erdif:utilityNetwork",
+      "label": {"en": "Utility network connection", "cs": "Napojení na inženýrskou síť"},
       "range": "erdif:UtilityNetwork",
       "required": false,
       "cardinality": "0..*",
@@ -155,6 +168,7 @@
     {
       "term": "parking",
       "iri": "erdif:parking",
+      "label": {"en": "Parking", "cs": "Parkování"},
       "range": "erdif:Parking",
       "required": false,
       "cardinality": "0..*",
@@ -166,6 +180,7 @@
     {
       "term": "localArea",
       "iri": "erdif:localArea",
+      "label": {"en": "Local area amenity", "cs": "Vybavenost v okolí"},
       "range": "erdif:LocalArea",
       "required": false,
       "cardinality": "0..*",

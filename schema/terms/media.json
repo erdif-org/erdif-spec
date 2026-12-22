@@ -1,5 +1,6 @@
 {
   "name": "Media",
+  "label": {"en": "Media", "cs": "Multimédia"},
   "file": "media",
   "types": [
     "schema:MediaObject",
@@ -13,6 +14,7 @@
     {
       "term": "mediaType",
       "iri": "erdif:mediaType",
+      "label": {"en": "Media type", "cs": "Typ média"},
       "range": "erdif-cl:MediaType",
       "required": true,
       "codelist": "MediaType",
@@ -24,6 +26,7 @@
     {
       "term": "contentUrl",
       "iri": "schema:contentUrl",
+      "label": {"en": "Content URL", "cs": "URL obsahu"},
       "range": "xsd:anyURI",
       "required": true,
       "description": {
@@ -34,6 +37,7 @@
     {
       "term": "position",
       "iri": "erdif:position",
+      "label": {"en": "Position", "cs": "Pořadí"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -44,6 +48,7 @@
     {
       "term": "caption",
       "iri": "schema:caption",
+      "label": {"en": "Caption", "cs": "Popisek"},
       "range": "rdf:langString",
       "required": false,
       "languageMap": true,

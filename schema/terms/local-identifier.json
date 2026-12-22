@@ -1,5 +1,6 @@
 {
   "name": "LocalIdentifier",
+  "label": {"en": "Local identifier", "cs": "Lokální identifikátor"},
   "file": "local-identifier",
   "types": [
     "erdif:LocalIdentifier"
@@ -12,6 +13,7 @@
     {
       "term": "registry",
       "iri": "erdif:registry",
+      "label": {"en": "Registry", "cs": "Rejstřík"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -22,6 +24,7 @@
     {
       "term": "registryCountry",
       "iri": "erdif:registryCountry",
+      "label": {"en": "Registry country", "cs": "Země rejstříku"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -35,6 +38,7 @@
     {
       "term": "registryLevel",
       "iri": "erdif:registryLevel",
+      "label": {"en": "Registry level", "cs": "Úroveň rejstříku"},
       "range": "xsd:string",
       "required": false,
       "description": {
@@ -44,12 +48,13 @@
     },
     {
       "term": "identifier",
-      "iri": "schema:identifier",
+      "iri": "erdif:registryIdentifier",
+      "label": {"en": "Registry identifier", "cs": "Identifikátor v registru"},
       "range": "xsd:string",
       "required": true,
       "description": {
-        "cs": "Identifikátor objektu v registru.",
-        "en": "Identifier of the object in the registry."
+        "cs": "Identifikátor objektu v registru. Klíč `identifier` má uvnitř `localIdentifiers` vlastní význam `erdif:registryIdentifier`: nejde o identifikátor záznamu, ale o hodnotu, kterou záznam nese.",
+        "en": "Identifier of the object in the registry. Inside `localIdentifiers` the key `identifier` has its own meaning, `erdif:registryIdentifier`: it is not the identifier of the entry, but the value the entry carries."
       }
     }
   ]

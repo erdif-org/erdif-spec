@@ -1,5 +1,6 @@
 {
   "name": "ContactType",
+  "label": {"en": "Contact type", "cs": "Typ kontaktu"},
   "description": {
     "en": "Type of advertiser.",
     "cs": "Typ inzerenta."

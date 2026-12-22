@@ -1,5 +1,6 @@
 {
   "name": "LocalArea",
+  "label": {"en": "Local area amenity", "cs": "Vybavenost v okolí"},
   "file": "local-area",
   "types": [
     "schema:Place",
@@ -13,6 +14,7 @@
     {
       "term": "amenityType",
       "iri": "erdif:amenityType",
+      "label": {"en": "Amenity type", "cs": "Typ vybavenosti"},
       "range": "erdif-cl:AmenityType",
       "required": true,
       "codelist": "AmenityType",
@@ -24,6 +26,7 @@
     {
       "term": "name",
       "iri": "schema:name",
+      "label": {"en": "Name", "cs": "Název"},
       "range": "rdf:langString",
       "required": false,
       "languageMap": true,
@@ -35,6 +38,7 @@
     {
       "term": "distance",
       "iri": "erdif:distance",
+      "label": {"en": "Distance", "cs": "Vzdálenost"},
       "range": "schema:QuantitativeValue",
       "required": false,
       "description": {

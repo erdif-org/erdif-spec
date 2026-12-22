@@ -1,5 +1,6 @@
 {
   "name": "Building",
+  "label": {"en": "Building", "cs": "Budova"},
   "file": "building",
   "types": [
     "erdif:Building"
@@ -12,6 +13,7 @@
     {
       "term": "constructionType",
       "iri": "erdif:constructionType",
+      "label": {"en": "Construction type", "cs": "Typ konstrukce"},
       "range": "erdif-cl:ConstructionType",
       "required": false,
       "codelist": "ConstructionType",
@@ -23,6 +25,7 @@
     {
       "term": "yearBuilt",
       "iri": "schema:yearBuilt",
+      "label": {"en": "Year built", "cs": "Rok výstavby"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -33,6 +36,7 @@
     {
       "term": "lastRenovationYear",
       "iri": "erdif:lastRenovationYear",
+      "label": {"en": "Last renovation year", "cs": "Rok poslední rekonstrukce"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -43,6 +47,7 @@
     {
       "term": "floorsAboveGround",
       "iri": "erdif:floorsAboveGround",
+      "label": {"en": "Floors above ground", "cs": "Počet nadzemních podlaží"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -56,6 +61,7 @@
     {
       "term": "floorsUnderground",
       "iri": "erdif:floorsUnderground",
+      "label": {"en": "Floors underground", "cs": "Počet podzemních podlaží"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -69,6 +75,7 @@
     {
       "term": "elevator",
       "iri": "erdif:elevator",
+      "label": {"en": "Elevator", "cs": "Výtah"},
       "range": "xsd:boolean",
       "required": false,
       "description": {

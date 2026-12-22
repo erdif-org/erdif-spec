@@ -1,5 +1,6 @@
 {
   "name": "RealtyCondition",
+  "label": {"en": "Realty condition", "cs": "Stav nemovitosti"},
   "description": {
     "en": "Condition of the property.",
     "cs": "Stav nemovitosti."

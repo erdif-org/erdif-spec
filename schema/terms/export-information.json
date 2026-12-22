@@ -1,5 +1,6 @@
 {
   "name": "ExportInformation",
+  "label": {"en": "Export information", "cs": "Informace o exportu"},
   "file": "export-information",
   "types": [
     "erdif:ExportInformation"
@@ -12,6 +13,7 @@
     {
       "term": "sourceSystem",
       "iri": "erdif:sourceSystem",
+      "label": {"en": "Source system", "cs": "Zdrojový systém"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -22,6 +24,7 @@
     {
       "term": "sourceAdvertId",
       "iri": "erdif:sourceAdvertId",
+      "label": {"en": "Source advert ID", "cs": "ID inzerátu ve zdrojovém systému"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -32,6 +35,7 @@
     {
       "term": "exportedAt",
       "iri": "erdif:exportedAt",
+      "label": {"en": "Exported at", "cs": "Čas exportu"},
       "range": "xsd:dateTime",
       "required": true,
       "description": {

@@ -1,5 +1,6 @@
 {
   "name": "Advert",
+  "label": {"en": "Advert", "cs": "Inzerát"},
   "file": "advert",
   "types": [
     "schema:RealEstateListing",
@@ -13,6 +14,7 @@
     {
       "term": "formatVersion",
       "iri": "erdif:formatVersion",
+      "label": {"en": "Format version", "cs": "Verze formátu"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -26,6 +28,7 @@
     {
       "term": "identifier",
       "iri": "schema:identifier",
+      "label": {"en": "Identifier", "cs": "Identifikátor"},
       "range": "xsd:string",
       "required": true,
       "description": {
@@ -36,6 +39,7 @@
     {
       "term": "datePosted",
       "iri": "schema:datePosted",
+      "label": {"en": "Date posted", "cs": "Datum zveřejnění"},
       "range": "xsd:dateTime",
       "required": true,
       "description": {
@@ -46,6 +50,7 @@
     {
       "term": "transactionType",
       "iri": "erdif:transactionType",
+      "label": {"en": "Transaction type", "cs": "Typ transakce"},
       "range": "erdif-cl:TransactionType",
       "required": true,
       "codelist": "TransactionType",
@@ -57,6 +62,7 @@
     {
       "term": "description",
       "iri": "schema:description",
+      "label": {"en": "Description", "cs": "Popis"},
       "range": "rdf:langString",
       "required": true,
       "languageMap": true,
@@ -68,6 +74,7 @@
     {
       "term": "contact",
       "iri": "erdif:contact",
+      "label": {"en": "Contact", "cs": "Kontakt"},
       "range": "erdif:Contact",
       "required": true,
       "description": {
@@ -78,6 +85,7 @@
     {
       "term": "realty",
       "iri": "erdif:realty",
+      "label": {"en": "Realty", "cs": "Nemovitost"},
       "range": "erdif:Realty",
       "required": true,
       "description": {
@@ -88,6 +96,7 @@
     {
       "term": "prices",
       "iri": "erdif:price",
+      "label": {"en": "Price", "cs": "Cena"},
       "range": "erdif:Price",
       "required": true,
       "cardinality": "1..*",
@@ -99,6 +108,7 @@
     {
       "term": "media",
       "iri": "erdif:media",
+      "label": {"en": "Media", "cs": "Multimédia"},
       "range": "erdif:Media",
       "required": false,
       "cardinality": "0..*",
@@ -110,6 +120,7 @@
     {
       "term": "exportInformation",
       "iri": "erdif:exportInformation",
+      "label": {"en": "Export information", "cs": "Informace o exportu"},
       "range": "erdif:ExportInformation",
       "required": true,
       "description": {

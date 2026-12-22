@@ -1,5 +1,6 @@
 {
   "name": "Contact",
+  "label": {"en": "Contact", "cs": "Kontakt"},
   "file": "contact",
   "types": [
     "schema:Person",
@@ -14,6 +15,7 @@
     {
       "term": "contactType",
       "iri": "erdif:contactType",
+      "label": {"en": "Contact type", "cs": "Typ kontaktu"},
       "range": "erdif-cl:ContactType",
       "required": true,
       "codelist": "ContactType",
@@ -25,6 +27,7 @@
     {
       "term": "name",
       "iri": "schema:name",
+      "label": {"en": "Name", "cs": "Název"},
       "range": "rdf:langString",
       "required": true,
       "languageMap": true,
@@ -36,6 +39,7 @@
     {
       "term": "email",
       "iri": "schema:email",
+      "label": {"en": "Email", "cs": "E-mail"},
       "range": "xsd:string",
       "required": false,
       "description": {
@@ -49,6 +53,7 @@
     {
       "term": "telephone",
       "iri": "schema:telephone",
+      "label": {"en": "Telephone", "cs": "Telefon"},
       "range": "xsd:string",
       "required": false,
       "description": {

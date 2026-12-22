@@ -1,5 +1,6 @@
 {
   "name": "Room",
+  "label": {"en": "Room", "cs": "Místnost"},
   "file": "room",
   "types": [
     "schema:Room",
@@ -13,6 +14,7 @@
     {
       "term": "roomType",
       "iri": "erdif:roomType",
+      "label": {"en": "Room type", "cs": "Typ místnosti"},
       "range": "erdif-cl:RoomType",
       "required": true,
       "codelist": "RoomType",
@@ -24,6 +26,7 @@
     {
       "term": "floorSize",
       "iri": "schema:floorSize",
+      "label": {"en": "Floor size", "cs": "Podlahová plocha"},
       "range": "schema:QuantitativeValue",
       "required": false,
       "description": {
@@ -41,6 +44,7 @@
     {
       "term": "floorLevel",
       "iri": "erdif:floorLevel",
+      "label": {"en": "Floor level", "cs": "Podlaží"},
       "range": "xsd:integer",
       "required": false,
       "description": {
@@ -51,6 +55,7 @@
     {
       "term": "accessibility",
       "iri": "erdif:accessibility",
+      "label": {"en": "Accessibility", "cs": "Bezbariérovost"},
       "range": "erdif-cl:AccessibilityFeature",
       "required": false,
       "cardinality": "0..*",
@@ -63,6 +68,7 @@
     {
       "term": "equipment",
       "iri": "erdif:equipment",
+      "label": {"en": "Equipment", "cs": "Vybavení"},
       "range": "erdif:Equipment",
       "required": false,
       "cardinality": "0..*",

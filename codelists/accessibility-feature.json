@@ -1,5 +1,6 @@
 {
   "name": "AccessibilityFeature",
+  "label": {"en": "Accessibility feature", "cs": "Prvek bezbariérovosti"},
   "description": {
     "en": "Accessibility feature. `appliesTo` lists the levels (Realty, Room) the value may be used on.",
     "cs": "Prvek bezbariérovosti. `appliesTo` uvádí úrovně (Realty, Room), na kterých lze hodnotu použít."

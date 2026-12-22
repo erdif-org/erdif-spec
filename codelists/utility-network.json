@@ -1,5 +1,6 @@
 {
   "name": "UtilityNetwork",
+  "label": {"en": "Utility network type", "cs": "Druh inženýrské sítě"},
   "description": {
     "en": "Type of utility network.",
     "cs": "Druh inženýrské sítě."

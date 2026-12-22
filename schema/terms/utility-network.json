@@ -1,5 +1,6 @@
 {
   "name": "UtilityNetwork",
+  "label": {"en": "Utility network connection", "cs": "Napojení na inženýrskou síť"},
   "file": "utility-network",
   "types": [
     "erdif:UtilityNetwork"
@@ -12,6 +13,7 @@
     {
       "term": "network",
       "iri": "erdif:network",
+      "label": {"en": "Network", "cs": "Síť"},
       "range": "erdif-cl:UtilityNetwork",
       "required": true,
       "codelist": "UtilityNetwork",
@@ -23,6 +25,7 @@
     {
       "term": "connection",
       "iri": "erdif:connection",
+      "label": {"en": "Connection", "cs": "Způsob napojení"},
       "range": "erdif-cl:UtilityConnection",
       "required": true,
       "codelist": "UtilityConnection",

@@ -68,11 +68,7 @@ jobs:
       # released, restrict this to tags so dev changes do not overwrite v1.
       - name: Collect version-independent files
         if: startsWith(github.ref, 'refs/heads/') || startsWith(github.ref, 'refs/tags/')
-        run: |
-          mkdir -p dist/ns/v1 dist/schema/v1 dist/codelist/v1
-          cp schema/context.jsonld docs/ns/v1/erdif.ttl dist/ns/v1/
-          cp schema/*.schema.json dist/schema/v1/
-          cp codelists/*.json dist/codelist/v1/
+        run: python scripts/build_dist.py dist
 
       - name: Publish version-independent files
         if: startsWith(github.ref, 'refs/heads/') || startsWith(github.ref, 'refs/tags/')
