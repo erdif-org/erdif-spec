@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -53,7 +53,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1742,10 +1742,10 @@ address and one for the building.</p>
 </tr>
 <tr>
 <td><code>identifier</code></td>
-<td><a href="https://schema.org/identifier"><code>schema:identifier</code></a></td>
+<td><a href="../../vocabulary/#prop-registry-identifier"><code>erdif:registryIdentifier</code></a></td>
 <td><code>xsd:string</code></td>
 <td><code>1</code></td>
-<td>Identifier of the object in the registry.</td>
+<td>Identifier of the object in the registry. Inside <code>localIdentifiers</code> the key <code>identifier</code> has its own meaning, <code>erdif:registryIdentifier</code>: it is not the identifier of the entry, but the value the entry carries.</td>
 </tr>
 </tbody>
 </table>
