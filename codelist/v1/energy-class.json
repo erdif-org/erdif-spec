@@ -1,5 +1,6 @@
 {
   "name": "EnergyClass",
+  "label": {"en": "Energy class", "cs": "Energetická třída"},
   "description": {
     "en": "Energy performance class per the EPBD directive.",
     "cs": "Třída energetické náročnosti podle směrnice EPBD."

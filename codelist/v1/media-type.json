@@ -1,5 +1,6 @@
 {
   "name": "MediaType",
+  "label": {"en": "Media type", "cs": "Typ média"},
   "description": {
     "en": "Type of media item.",
     "cs": "Druh média."

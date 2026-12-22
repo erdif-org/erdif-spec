@@ -1,5 +1,6 @@
 {
   "name": "OwnershipType",
+  "label": {"en": "Ownership type", "cs": "Typ vlastnictví"},
   "description": {
     "en": "Form of ownership of the property.",
     "cs": "Forma vlastnictví nemovitosti."

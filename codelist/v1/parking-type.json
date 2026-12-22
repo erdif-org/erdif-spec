@@ -1,5 +1,6 @@
 {
   "name": "ParkingType",
+  "label": {"en": "Parking type", "cs": "Typ parkování"},
   "description": {
     "en": "Type of parking.",
     "cs": "Druh parkování."

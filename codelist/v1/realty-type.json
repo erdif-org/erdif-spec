@@ -1,5 +1,6 @@
 {
   "name": "RealtyType",
+  "label": {"en": "Realty type", "cs": "Typ nemovitosti"},
   "description": {
     "en": "Type of real estate.",
     "cs": "Druh nemovitosti."

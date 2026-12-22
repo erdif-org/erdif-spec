@@ -1,5 +1,6 @@
 {
   "name": "TransactionType",
+  "label": {"en": "Transaction type", "cs": "Typ transakce"},
   "description": {
     "en": "Type of transaction the offer concerns.",
     "cs": "Typ transakce, které se nabídka týká."

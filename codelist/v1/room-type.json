@@ -1,5 +1,6 @@
 {
   "name": "RoomType",
+  "label": {"en": "Room type", "cs": "Typ místnosti"},
   "description": {
     "en": "Type of room.",
     "cs": "Druh místnosti."

@@ -1,5 +1,6 @@
 {
   "name": "UtilityConnection",
+  "label": {"en": "Utility connection", "cs": "Způsob napojení"},
   "description": {
     "en": "Means of connection to a utility network. `appliesTo` lists the networks the value belongs to.",
     "cs": "Způsob napojení na inženýrskou síť. `appliesTo` uvádí sítě, ke kterým hodnota patří."

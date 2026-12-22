@@ -45,7 +45,7 @@
       "minLength": 1
     },
     "identifier": {
-      "description": "Identifier of the object in the registry.",
+      "description": "Identifier of the object in the registry. Inside `localIdentifiers` the key `identifier` has its own meaning, `erdif:registryIdentifier`: it is not the identifier of the entry, but the value the entry carries.",
       "type": "string",
       "minLength": 1
     }

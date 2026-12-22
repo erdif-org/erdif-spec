@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ERDIF vocabulary (v1)</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.5rem; }
+  code { font-family: ui-monospace, monospace; }
+  dt { margin-top: 1rem; font-weight: 600; }
+  dt:target { outline: 2px solid; outline-offset: 4px; }
+  dd { margin: 0.15rem 0 0 0; }
+  .muted { opacity: 0.75; }
+</style>
+</head>
+<body>
+<h1>ERDIF vocabulary (v1)</h1>
+<p>Terms of the <code>erdif:</code> namespace of the European Real Estate Data Interchange Format.</p>
+<p><a href="erdif.ttl">RDFS/OWL vocabulary (Turtle)</a> · <a href="context.jsonld">JSON-LD context</a> · <a href="https://erdif-org.github.io/erdif-spec/latest/vocabulary/">documentation</a></p>
+<dl>
+<dt id="Advert"><code>Advert</code> — class</dt>
+<dd>Root entity of the format. Represents a single real estate offer.</dd>
+<dt id="Price"><code>Price</code> — class</dt>
+<dd>A single price item of the offer. An offer may carry several of different types.</dd>
+<dt id="Contact"><code>Contact</code> — class</dt>
+<dd>Contact entity of the offer. Kept separate from property data so personal data can be removed or anonymised independently.</dd>
+<dt id="Realty"><code>Realty</code> — class</dt>
+<dd>The physical property. Kept separate from the commercial part because its description is independent of how it is currently advertised.</dd>
+<dt id="Building"><code>Building</code> — class</dt>
+<dd>The building the property belongs to. Its attributes are shared by all units in the building, so they are kept apart from the unit itself.</dd>
+<dt id="Location"><code>Location</code> — class</dt>
+<dd>Location of the property combining three independent means of identification.</dd>
+<dt id="InspireIdentifier"><code>InspireIdentifier</code> — class</dt>
+<dd>Supranational INSPIRE identifier of a spatial object (address, building or cadastral parcel).</dd>
+<dt id="LocalIdentifier"><code>LocalIdentifier</code> — class</dt>
+<dd>Identifier from a national registry. Passed through unchanged for verification in local registries.</dd>
+<dt id="LocalArea"><code>LocalArea</code> — class</dt>
+<dd>An amenity in the surroundings of the property. Kept separate from `Location`, because it is descriptive information, not spatial identification.</dd>
+<dt id="Room"><code>Room</code> — class</dt>
+<dd>A room of the property. Layout and total usable area can be derived from rooms.</dd>
+<dt id="Equipment"><code>Equipment</code> — class</dt>
+<dd>An item of equipment bound to a specific room.</dd>
+<dt id="UtilityNetwork"><code>UtilityNetwork</code> — class</dt>
+<dd>Connection of the property to a utility network. Network and connection are two independent axes, hence two codelists.</dd>
+<dt id="Parking"><code>Parking</code> — class</dt>
+<dd>A parking option belonging to the property. Not modelled as a room, because parking does not count towards the layout or usable area of the unit.</dd>
+<dt id="Media"><code>Media</code> — class</dt>
+<dd>A multimedia item of the offer, including display order.</dd>
+<dt id="ExportInformation"><code>ExportInformation</code> — class</dt>
+<dd>Audit trail enabling record matching on repeated import across systems.</dd>
+<dt id="formatVersion"><code>formatVersion</code> — property</dt>
+<dd>Version of the ERDIF format the document was created against.</dd>
+<dt id="transactionType"><code>transactionType</code> — property</dt>
+<dd>Type of transaction the offer concerns.</dd>
+<dt id="contact"><code>contact</code> — property</dt>
+<dd>Contact entity managing the offer.</dd>
+<dt id="realty"><code>realty</code> — property</dt>
+<dd>Physical property the offer concerns.</dd>
+<dt id="price"><code>price</code> — property</dt>
+<dd>Price items of the offer.</dd>
+<dt id="media"><code>media</code> — property</dt>
+<dd>Photos, videos, floor plans and virtual tours.</dd>
+<dt id="exportInformation"><code>exportInformation</code> — property</dt>
+<dd>Export audit trail.</dd>
+<dt id="priceType"><code>priceType</code> — property</dt>
+<dd>Type of the price item.</dd>
+<dt id="priceOnRequest"><code>priceOnRequest</code> — property</dt>
+<dd>Flag indicating that the price is available on request only.</dd>
+<dt id="negotiable"><code>negotiable</code> — property</dt>
+<dd>Flag indicating whether the price is negotiable.</dd>
+<dt id="contactType"><code>contactType</code> — property</dt>
+<dd>Type of advertiser (agent, office, owner).</dd>
+<dt id="realtyType"><code>realtyType</code> — property</dt>
+<dd>Type of real estate.</dd>
+<dt id="ownershipType"><code>ownershipType</code> — property</dt>
+<dd>Form of ownership.</dd>
+<dt id="energyClass"><code>energyClass</code> — property</dt>
+<dd>Energy class per the EPBD directive.</dd>
+<dt id="condition"><code>condition</code> — property</dt>
+<dd>Condition of the property itself; may differ from the condition of the building.</dd>
+<dt id="plotSize"><code>plotSize</code> — property</dt>
+<dd>Area of the land plot in square metres (`MTK`).</dd>
+<dt id="floorLevel"><code>floorLevel</code> — property</dt>
+<dd>Floor on which the unit is located (0 = ground floor, negative = underground).</dd>
+<dt id="accessibility"><code>accessibility</code> — property</dt>
+<dd>Accessibility features of the property as a whole (entrance, access).</dd>
+<dt id="location"><code>location</code> — property</dt>
+<dd>Location of the property.</dd>
+<dt id="building"><code>building</code> — property</dt>
+<dd>Building the property is part of or consists of. Omitted for land.</dd>
+<dt id="room"><code>room</code> — property</dt>
+<dd>Breakdown into rooms. Land parcels have none.</dd>
+<dt id="utilityNetwork"><code>utilityNetwork</code> — property</dt>
+<dd>Utility network connections.</dd>
+<dt id="parking"><code>parking</code> — property</dt>
+<dd>Parking options belonging to the property.</dd>
+<dt id="localArea"><code>localArea</code> — property</dt>
+<dd>Amenities in the surroundings of the property (transport, schools, parks, ...).</dd>
+<dt id="constructionType"><code>constructionType</code> — property</dt>
+<dd>Main load-bearing construction of the building.</dd>
+<dt id="lastRenovationYear"><code>lastRenovationYear</code> — property</dt>
+<dd>Year of the last major renovation of the building.</dd>
+<dt id="floorsAboveGround"><code>floorsAboveGround</code> — property</dt>
+<dd>Number of above-ground floors including the ground floor.</dd>
+<dt id="floorsUnderground"><code>floorsUnderground</code> — property</dt>
+<dd>Number of underground floors.</dd>
+<dt id="elevator"><code>elevator</code> — property</dt>
+<dd>Flag indicating whether the building has an elevator.</dd>
+<dt id="globalIdentifier"><code>globalIdentifier</code> — property</dt>
+<dd>Supranational INSPIRE spatial identifier.</dd>
+<dt id="approximateCoordinates"><code>approximateCoordinates</code> — property</dt>
+<dd>Flag indicating whether coordinates are approximate.</dd>
+<dt id="localIdentifier"><code>localIdentifier</code> — property</dt>
+<dd>National registry identifiers (e.g. RUIAN).</dd>
+<dt id="inspireTheme"><code>inspireTheme</code> — property</dt>
+<dd>INSPIRE theme code: `AD` (addresses), `BU` (buildings), `CP` (cadastral parcels).</dd>
+<dt id="inspireNamespace"><code>inspireNamespace</code> — property</dt>
+<dd>Namespace of the data provider (e.g. `CZ.CUZK.AD`).</dd>
+<dt id="inspireLocalId"><code>inspireLocalId</code> — property</dt>
+<dd>Identifier of the object within the namespace.</dd>
+<dt id="registry"><code>registry</code> — property</dt>
+<dd>Name of the registry (e.g. `RUIAN`).</dd>
+<dt id="registryCountry"><code>registryCountry</code> — property</dt>
+<dd>Country of the registry per ISO 3166-1 alpha-2.</dd>
+<dt id="registryLevel"><code>registryLevel</code> — property</dt>
+<dd>Level of the identified object within the registry (e.g. `Address`, `Building`, `Parcel`).</dd>
+<dt id="registryIdentifier"><code>registryIdentifier</code> — property</dt>
+<dd>Identifier of the object in the registry. Inside `localIdentifiers` the key `identifier` has its own meaning, `erdif:registryIdentifier`: it is not the identifier of the entry, but the value the entry carries.</dd>
+<dt id="amenityType"><code>amenityType</code> — property</dt>
+<dd>Type of amenity.</dd>
+<dt id="distance"><code>distance</code> — property</dt>
+<dd>Distance from the property in metres (`MTR`).</dd>
+<dt id="roomType"><code>roomType</code> — property</dt>
+<dd>Type of room.</dd>
+<dt id="equipment"><code>equipment</code> — property</dt>
+<dd>Room equipment. Bound to the room, not the whole property.</dd>
+<dt id="equipmentType"><code>equipmentType</code> — property</dt>
+<dd>Category of equipment.</dd>
+<dt id="network"><code>network</code> — property</dt>
+<dd>Type of utility network.</dd>
+<dt id="connection"><code>connection</code> — property</dt>
+<dd>Means of connection to the given network.</dd>
+<dt id="parkingType"><code>parkingType</code> — property</dt>
+<dd>Type of parking.</dd>
+<dt id="count"><code>count</code> — property</dt>
+<dd>Number of spaces of this type. Defaults to 1.</dd>
+<dt id="includedInPrice"><code>includedInPrice</code> — property</dt>
+<dd>Flag indicating whether parking is included in the main price.</dd>
+<dt id="mediaType"><code>mediaType</code> — property</dt>
+<dd>Type of media.</dd>
+<dt id="position"><code>position</code> — property</dt>
+<dd>Display order.</dd>
+<dt id="sourceSystem"><code>sourceSystem</code> — property</dt>
+<dd>Identification of the source software.</dd>
+<dt id="sourceAdvertId"><code>sourceAdvertId</code> — property</dt>
+<dd>Advert identifier within the source system.</dd>
+<dt id="exportedAt"><code>exportedAt</code> — property</dt>
+<dd>Timestamp of the export.</dd>
+</dl>
+</body>
+</html>

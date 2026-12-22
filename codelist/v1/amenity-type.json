@@ -1,5 +1,6 @@
 {
   "name": "AmenityType",
+  "label": {"en": "Amenity type", "cs": "Typ vybavenosti"},
   "description": {
     "en": "Type of amenity in the surroundings of the property.",
     "cs": "Druh občanské vybavenosti v okolí nemovitosti."

@@ -112,7 +112,11 @@
     "equipment": { "@id": "erdif:equipment", "@container": "@set" },
     "utilityNetworks": { "@id": "erdif:utilityNetwork", "@container": "@set" },
     "parking": { "@id": "erdif:parking", "@container": "@set" },
-    "localIdentifiers": { "@id": "erdif:localIdentifier", "@container": "@set" },
+    "localIdentifiers": {
+      "@id": "erdif:localIdentifier",
+      "@container": "@set",
+      "@context": { "identifier": { "@id": "erdif:registryIdentifier" } }
+    },
     "localArea": { "@id": "erdif:localArea", "@container": "@set" },
 
     "price": { "@id": "schema:price", "@type": "xsd:decimal" },
